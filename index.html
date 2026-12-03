@@ -3,13 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>신나아짐 PT&amp;헬스 가경</title>
+<title>전 직원 물리치료사 신나아짐 PT 예약 사이트</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="전 직원 물리치료사 재활 PT 스튜디오 신나아짐. 예약, 연락처, 오시는 길, 블로그와 인스타그램을 한곳에서.">
-<meta property="og:title" content="신나아짐 PT&amp;헬스 가경">
-<meta property="og:description" content="물리치료사가 지도하는 재활 PT · 청주 가경동">
+<meta name="description" content="몸이 나아지고 운동이 신나는 곳, 신나아짐">
+<meta property="og:title" content="전 직원 물리치료사 신나아짐 PT 예약 사이트">
+<meta property="og:description" content="몸이 나아지고 운동이 신나는 곳, 신나아짐">
 <meta property="og:locale" content="ko_KR">
 <meta name="theme-color" content="#1F2A24">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "신나아짐 PT 예약 사이트",
+  "url": "https://shinnaagym-booking.vercel.app/",
+  "description": "몸이 나아지고 운동이 신나는 곳, 신나아짐",
+  "hasPart": [
+    { "@type": "SiteNavigationElement", "name": "이런 분들께", "url": "https://shinnaagym-booking.vercel.app/#who" },
+    { "@type": "SiteNavigationElement", "name": "회원 관리", "url": "https://shinnaagym-booking.vercel.app/#care" },
+    { "@type": "SiteNavigationElement", "name": "지도하는 사람", "url": "https://shinnaagym-booking.vercel.app/#coach" },
+    { "@type": "SiteNavigationElement", "name": "회원 후기", "url": "https://shinnaagym-booking.vercel.app/#review" },
+    { "@type": "SiteNavigationElement", "name": "예약", "url": "https://shinnaagym-booking.vercel.app/#reserve" },
+    { "@type": "SiteNavigationElement", "name": "더 알아보기", "url": "https://shinnaagym-booking.vercel.app/#links" },
+    { "@type": "SiteNavigationElement", "name": "오시는 길", "url": "https://shinnaagym-booking.vercel.app/#info" }
+  ]
+}
+</script>
 <style>
   @font-face {
     font-family: "Pretendard";
@@ -147,6 +165,17 @@
   .social a:hover { border-color: var(--muted); }
   .social a:active { transform: scale(.985); }
   .social .badge { width: 26px; height: 26px; border-radius: 8px; }
+
+  /* ── Table of contents (jump to section) ────────────────────── */
+  .toc { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .toc a {
+    display: inline-flex; align-items: center; padding: 9px 14px; border-radius: 999px;
+    background: var(--card); border: 1px solid var(--line); color: var(--ink);
+    font-size: 13.5px; font-weight: 600; text-decoration: none;
+    transition: border-color .2s var(--ease), transform .2s var(--ease);
+  }
+  .toc a:hover { border-color: var(--muted); }
+  .toc a:active { transform: scale(.97); }
 
   /* ── Reservation ────────────────────── */
   .resv-card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px; }
@@ -536,10 +565,20 @@
       <span class="badge insta" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></span>인스타그램
     </a>
   </nav>
+
+  <nav class="toc" aria-label="목차">
+    <a href="#who">이런 분들께</a>
+    <a href="#care">회원 관리</a>
+    <a href="#coach">지도하는 사람</a>
+    <a href="#review">회원 후기</a>
+    <a href="#reserve">예약</a>
+    <a href="#links">더 알아보기</a>
+    <a href="#info">오시는 길</a>
+  </nav>
 </div>
 
 <div class="content">
-  <section aria-labelledby="who-title">
+  <section aria-labelledby="who-title" id="who">
     <p class="label">이런 분들이 찾아오세요</p>
     <h2 id="who-title">아픈 곳이 있어도,<br>운동을 시작할 수 있어요</h2>
     <ul class="who">
@@ -567,7 +606,7 @@
     <p class="also">산전 · 산후 맞춤 운동, 성장기 아이 키 성장 운동도 함께해요. 모든 수업은 1:1 또는 2:1 프라이빗이에요.</p>
   </section>
 
-  <section aria-labelledby="care-title">
+  <section aria-labelledby="care-title" id="care">
     <p class="label">회원 관리</p>
     <h2 id="care-title">기록이 쌓이면<br>변화가 보여요</h2>
     <p class="care-lede">초진 문진표, 평가지, PT 일지, 운동 수행 그래프까지. 물리치료사가 회원님의 몸을 데이터로 관리해요.</p>
@@ -676,7 +715,7 @@
     <p class="note">문진표 · 평가 · PT 일지는 예시 화면이고, 두 그래프는 한 회원의 실제 기록(2026년 3월 2일 ~ 8월 24일)이에요. 개인 정보는 표시하지 않았어요.</p>
   </section>
 
-  <section aria-labelledby="coach-title">
+  <section aria-labelledby="coach-title" id="coach">
     <p class="label">지도하는 사람</p>
     <h2 id="coach-title" class="sr-title">전 직원이 물리치료사예요</h2>
     <a class="profile" href="assets/profile.jpg" target="_blank" rel="noopener">
@@ -689,7 +728,7 @@
     </a>
   </section>
 
-  <section aria-labelledby="review-title">
+  <section aria-labelledby="review-title" id="review">
     <p class="label">회원 후기</p>
     <h2 id="review-title">다녀가신 분들이 남긴 이야기</h2>
     <blockquote class="quote">“세 번 수업을 받았는데 나아지는 느낌이 들고, 회복 가능성이 보여 정말 기뻐요.”</blockquote>
@@ -757,7 +796,7 @@
     </div>
   </section>
 
-  <section aria-labelledby="links-title">
+  <section aria-labelledby="links-title" id="links">
     <p class="label">더 알아보기</p>
     <h2 id="links-title">운동 이야기와 소식</h2>
     <ul class="links">
@@ -779,7 +818,7 @@
     </ul>
   </section>
 
-  <section aria-labelledby="info-title">
+  <section aria-labelledby="info-title" id="info">
     <p class="label">오시는 길</p>
     <h2 id="info-title">이용 안내</h2>
     <div class="info">
