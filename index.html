@@ -389,6 +389,23 @@
     font-family: var(--font-display); font-size: 18px; line-height: 1.6;
   }
   .quote-src { margin: 8px 0 0 19px; font-size: 13.5px; color: var(--muted); }
+  .review-list { display: flex; flex-direction: column; gap: 14px; margin-bottom: 14px; }
+  .review-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 14px; }
+  .review-card img {
+    display: block; width: 100%; height: 190px; object-fit: cover;
+    border-radius: 12px; margin-bottom: 10px;
+  }
+  .review-stars { color: var(--leaf); font-size: 14px; letter-spacing: 2px; margin-bottom: 6px; }
+  .review-text { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--ink); white-space: pre-line; }
+  .review-more {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 48px; border-radius: 14px;
+    background: var(--card); border: 1px solid var(--line); color: var(--ink);
+    font-size: 14.5px; font-weight: 600; text-decoration: none;
+    transition: border-color .2s var(--ease), transform .2s var(--ease);
+  }
+  .review-more:hover { border-color: var(--muted); }
+  .review-more:active { transform: scale(.985); }
   .tags { margin: 20px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
   .tags li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 12px; font-size: 14.5px; }
   .tags .bar { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--paper-2); overflow: hidden; }
@@ -744,8 +761,37 @@
   <section aria-labelledby="review-title" id="review">
     <p class="label">회원 후기</p>
     <h2 id="review-title">다녀가신 분들이 남긴 이야기</h2>
-    <blockquote class="quote">“세 번 수업을 받았는데 나아지는 느낌이 들고, 회복 가능성이 보여 정말 기뻐요.”</blockquote>
-    <p class="quote-src">십자인대 수술 후 재활 중인 회원 · 네이버 방문자 리뷰</p>
+    <div class="review-list">
+      <div class="review-card">
+        <img src="assets/review-1.jpg" width="754" height="450" loading="lazy" alt="신나아짐 센터 내부 운동 공간">
+        <p class="review-stars" aria-label="별점 5점">★★★★★</p>
+        <p class="review-text">원장님과 1년정도 운동했는데, 주변에서 다 놀랄만큼 좋아졌다고 난리여서 선생님 따라서 오송에서 청주까지 왔습니다!! 너무 잘하셔서 평생 운동할거예요!!!!</p>
+      </div>
+      <div class="review-card">
+        <img src="assets/review-2.jpg" width="480" height="465" loading="lazy" alt="신나아짐 센터 내부, 크리스마스 장식이 놓인 운동 공간">
+        <p class="review-stars" aria-label="별점 5점">★★★★★</p>
+        <p class="review-text">대표님이 오송에 일했을 때도 pt 받았는데 청주에 차렸다고 해서 같이 따라왔어요! 1년 넘게 운동하고 있는데 항상 만족하면서 pt 받고 있습니다~! 청주에서 전문적인 pt 받고 싶으시면 여기 강추드립니다!!!!</p>
+      </div>
+      <div class="review-card">
+        <img src="assets/review-3.jpg" width="505" height="515" loading="lazy" alt="신나아짐 회원이 바벨 스쿼트 운동을 하는 모습">
+        <p class="review-stars" aria-label="별점 5점">★★★★★</p>
+        <p class="review-text">가오픈 상태에서 상담받고 이제 7회차를 진행했는데 짧은 시간에 많은 변화를 겪었어요! 목디스크시술, 오십견수술, 요추신경치료의 과정으로 어깨가 굳어가고 힘이 들어가지않았는데 10kg바벨을... 통증이 사라져서 너무 만족스럽슴다~</p>
+      </div>
+      <div class="review-card">
+        <img src="assets/review-4.jpg" width="480" height="495" loading="lazy" alt="신나아짐 센터 내부, 트레드밀과 운동기구가 있는 공간">
+        <p class="review-stars" aria-label="별점 5점">★★★★★</p>
+        <p class="review-text">출산하고 몸 관리가 필요해서 산후 재활 PT를 시작하게 됐어요! 지인 추천으로 1회 체험을 받아봤는데 생각보다 너무 만족스러워서 고민 없이 30회 등록했습니다. 혼자 운동하는 것보다 전문적으로 관리받을 수 있어서 좋고, 앞으로 꾸준히 다니면서 몸이 어떻게 달라질지 기대가 됩니다. 산후 재활 PT 찾으시는 분들께 추천합니다.</p>
+      </div>
+      <div class="review-card">
+        <img src="assets/review-5.jpg" width="764" height="492" loading="lazy" alt="신나아짐 센터 내부, 러닝머신과 운동 공간 전경">
+        <p class="review-stars" aria-label="별점 5점">★★★★★</p>
+        <p class="review-text">허리 디스크와 하체 근력 부족으로 일상생활까지 힘들었을 때 신종수 선생님을 처음 만났습니다. 무리하게 무게를 치거나 억지로 시키는 운동이 아니라, 제 몸 상태에 맞춰 체계적으로 재활을 이끌어주신 덕분에 2년 동안 꾸준히 믿고 운동할 수 있었어요. 지금은 통증도 거의 없고 다리 힘도 정말 많이 좋아졌습니다. 재활뿐만 아니라 식단 관리도 현실적이고 꼼꼼하게 지도해 주셔서 무려 10kg 이상 감량에 성공했습니다. 이번에 선생님께서 재활센터를 오픈하셨다는 소식을 듣고 오송에서 차로 20분 걸리는 거리임에도 고민 없이 바로 재등록했습니다.</p>
+      </div>
+    </div>
+    <a class="review-more" href="https://map.naver.com/p/entry/place/2092720341?placePath=%2Freview%3FadditionalHeight%3D76%26entry%3Dplt%26fromPanelNum%3D1%26locale%3Dko%26svcName%3Dmap_pcv5%26timestamp%3D202612030920&amp;searchType=place&amp;lng=127.4266046&amp;lat=36.6170748&amp;c=15.00,0,0,0,dh" target="_blank" rel="noopener">
+      네이버 리뷰 더보기
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+    </a>
     <ul class="tags" aria-label="네이버 리뷰 키워드">
       <li>자세를 꼼꼼히 봐주세요<b>19</b><span class="bar"><i style="width:100%"></i></span></li>
       <li>친절해요<b>17</b><span class="bar"><i style="width:89%"></i></span></li>
